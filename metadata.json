@@ -1,0 +1,6 @@
+{
+  "name": "Viva Goa",
+  "description": "Connecting Goans through Food, Culture, Heritage & Community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
